@@ -3,8 +3,7 @@
   const root = document.documentElement;
   const toggle = document.querySelector('[data-theme-toggle]');
   const storedTheme = safeGet();
-  const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-  const initialTheme = storedTheme === 'dark' || storedTheme === 'light' ? storedTheme : systemTheme;
+  const initialTheme = storedTheme === 'dark' || storedTheme === 'light' ? storedTheme : 'dark';
 
   function updateToggle(theme) {
     if (!toggle) return;
